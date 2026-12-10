@@ -4,4 +4,9 @@
 Prints the entry text.
 """
 
-print("""Four billion years of tides, and the best you've done is a species that stares back at me through telescopes and still can't find its keys.""")
+# The Moon's review: how long it watched, what it saw, the verdict.
+WATCH = "Four billion years of tides,"
+VERDICT = "and the best you've done is a species that stares back at me through telescopes"
+STING = "and still can't find its keys."
+
+print(f"{WATCH} {VERDICT} {STING}")
